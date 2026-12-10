@@ -20,6 +20,8 @@ def main():
     parser.add_argument("--method", required=True,
                         choices=["kmeans", "gmm", "agglomerative"])
     parser.add_argument("--k", type=int, required=True)
+    parser.add_argument("--lambdas", type=float, nargs="+", default=None,
+                        help="extra lambda values added to the grid in the config")
     args = parser.parse_args()
 
     cfg = experiment.load_config()
@@ -29,8 +31,9 @@ def main():
     out_dir = Path("results/validation/lambda_search")
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    lambdas = sorted(set(cfg["tuning"]["lambda_candidates"] + (args.lambdas or [])))
     results = {}
-    for lam in cfg["tuning"]["lambda_candidates"]:
+    for lam in lambdas:
         csv_path = out_dir / f"{args.method}_k{args.k}_lam{lam}.csv"
         if csv_path.exists():
             df, status = pd.read_csv(csv_path), "loaded"

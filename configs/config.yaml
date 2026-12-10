@@ -6,6 +6,7 @@ tuning:
   subset_size: 40             # random subset of validation images used for tuning
   k_candidates: [3, 4, 5, 6, 8, 10, 12]
   lambda_candidates: [0.25, 0.5, 1.0, 2.0]
+  lambda_extension_gmm: [4.0, 8.0]   # added once: GMM's best lambda was at the grid edge
   selection_score: mean of (mIoU, ARI, boundary F-score)
 
 clustering:
