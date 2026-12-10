@@ -1,0 +1,19 @@
+# Experiment configuration (all random seeds and search grids live here)
+seed: 42
+
+tuning:
+  split: val                  # tuning uses the validation split only
+  subset_size: 40             # random subset of validation images used for tuning
+  k_candidates: [3, 4, 5, 6, 8, 10, 12]
+  lambda_candidates: [0.25, 0.5, 1.0, 2.0]
+  selection_score: mean of (mIoU, ARI, boundary F-score)
+
+clustering:
+  kmeans:        {n_init: 10, init: "k-means++", max_iter: 300, tol: 1.0e-4, sample_size: 20000}
+  gmm:           {n_init: 3, covariance_type: full, max_iter: 100, tol: 1.0e-3, sample_size: 20000}
+  agglomerative: {linkage: ward, sample_size: 4000, assignment: nearest centroid}
+
+preprocessing:
+  color_space: "CIE Lab (L/100, (a+128)/255, (b+128)/255)"
+  position: "x, y divided by max(height, width)"
+  resizing: none
