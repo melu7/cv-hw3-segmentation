@@ -1,0 +1,6 @@
+{
+  "method": "kmeans",
+  "k": 3,
+  "lambda": 0.5,
+  "validation_score": 0.2378502142768725
+}

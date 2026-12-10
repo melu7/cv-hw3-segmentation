@@ -1,0 +1,6 @@
+{
+  "k": 3,
+  "criterion": "highest mean of mIoU, ARI and boundary F",
+  "method_used": "kmeans color-only",
+  "validation_images": 40
+}
