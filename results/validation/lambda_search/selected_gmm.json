@@ -1,0 +1,6 @@
+{
+  "method": "gmm",
+  "k": 3,
+  "lambda": 2.0,
+  "validation_score": 0.2840999884523269
+}
