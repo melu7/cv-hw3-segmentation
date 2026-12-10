@@ -1,0 +1,6 @@
+{
+  "method": "agglomerative",
+  "k": 3,
+  "lambda": 0.5,
+  "validation_score": 0.24104214385854358
+}
