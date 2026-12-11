@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "k": 3,
+  "lambda": {
+    "kmeans": 0.5,
+    "gmm": 8.0,
+    "agglomerative": 0.5
+  },
+  "chosen_on": "validation subset of 40 images"
+}
