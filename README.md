@@ -13,7 +13,7 @@ Experiments were run in Google Colab (CPU runtime). Versions are recorded in
 
 - Python 3.13.18
 - numpy 2.4.6, scipy 1.16.3, scikit-learn 1.6.1, scikit-image 0.25.2,
-  matplotlib 3.10.0, pandas 2.2.3, pillow 13.0.0, pyyaml (see requirements.txt)
+  matplotlib 3.10.0, pandas 2.2.3, pillow 13.0.0, pyyaml 6.0.4
 
 Install: `pip install -r requirements.txt`  (Colab already provides most packages.)
 
