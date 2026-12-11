@@ -37,7 +37,7 @@ def main():
         d = data[name]
         method, features = name.split("_", 1)
         rows.append({
-            "method": method, "features": features.replace("_", "+"),
+            "method": method, "features": {"color_only": "color-only", "color_position": "color+position"}[features],
             "lambda": d.spatial_weight.iloc[0],
             "mIoU": f"{d.miou.mean():.3f} ± {d.miou.std():.3f}",
             "ARI": f"{d.ari.mean():.3f} ± {d.ari.std():.3f}",

@@ -1,0 +1,7 @@
+group,rank,image_id,average_score
+highest,1,201080,0.553
+highest,2,8068,0.472
+median,100,196062,0.258
+median,101,145079,0.258
+lowest,199,187058,0.14
+lowest,200,102062,0.131
