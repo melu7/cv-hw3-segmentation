@@ -1,0 +1,28 @@
+A,B,metric,mean_diff,ci95_low,ci95_high,excludes_0,A_wins_%
+kmeans_color_position,kmeans_color_only,mIoU,0.0013,-0.0025,0.0048,False,67.5
+kmeans_color_position,kmeans_color_only,ARI,0.0126,-0.0034,0.028,False,67.0
+kmeans_color_position,kmeans_color_only,Boundary F,0.0099,0.0022,0.0178,True,60.0
+gmm_color_position,gmm_color_only,mIoU,-0.002,-0.008,0.0038,False,59.0
+gmm_color_position,gmm_color_only,ARI,0.02,0.0004,0.039,True,65.0
+gmm_color_position,gmm_color_only,Boundary F,-0.0028,-0.0173,0.012,False,48.5
+agglomerative_color_position,agglomerative_color_only,mIoU,0.0009,-0.0027,0.0043,False,65.0
+agglomerative_color_position,agglomerative_color_only,ARI,0.0104,-0.0043,0.0246,False,67.0
+agglomerative_color_position,agglomerative_color_only,Boundary F,0.0122,0.0046,0.0198,True,55.0
+gmm_color_only,kmeans_color_only,mIoU,0.0213,0.0172,0.0257,True,86.5
+gmm_color_only,kmeans_color_only,ARI,0.0844,0.068,0.1013,True,82.0
+gmm_color_only,kmeans_color_only,Boundary F,0.0518,0.0409,0.0629,True,77.5
+agglomerative_color_only,kmeans_color_only,mIoU,0.0008,-0.0006,0.0022,False,52.5
+agglomerative_color_only,kmeans_color_only,ARI,0.0012,-0.0046,0.0069,False,49.0
+agglomerative_color_only,kmeans_color_only,Boundary F,-0.0003,-0.0033,0.0026,False,51.0
+gmm_color_only,agglomerative_color_only,mIoU,0.0205,0.0164,0.0249,True,83.0
+gmm_color_only,agglomerative_color_only,ARI,0.0832,0.0666,0.1,True,81.5
+gmm_color_only,agglomerative_color_only,Boundary F,0.0521,0.0411,0.0635,True,77.0
+gmm_color_position,kmeans_color_position,mIoU,0.018,0.0133,0.0231,True,76.0
+gmm_color_position,kmeans_color_position,ARI,0.0918,0.0723,0.1111,True,77.0
+gmm_color_position,kmeans_color_position,Boundary F,0.0392,0.0246,0.0538,True,66.5
+agglomerative_color_position,kmeans_color_position,mIoU,0.0004,-0.001,0.0019,False,52.0
+agglomerative_color_position,kmeans_color_position,ARI,-0.001,-0.0085,0.0067,False,50.5
+agglomerative_color_position,kmeans_color_position,Boundary F,0.002,-0.003,0.0067,False,54.5
+gmm_color_position,agglomerative_color_position,mIoU,0.0176,0.0128,0.0226,True,77.0
+gmm_color_position,agglomerative_color_position,ARI,0.0928,0.074,0.1117,True,77.5
+gmm_color_position,agglomerative_color_position,Boundary F,0.0372,0.022,0.0526,True,64.5
