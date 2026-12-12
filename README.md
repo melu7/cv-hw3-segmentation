@@ -1,6 +1,6 @@
 # Homework 3 - Image Segmentation with Unsupervised Clustering (BSDS500)
 
-Computer Vision, Fall 2026. Author: <YOUR NAME>
+Computer Vision. Author: Melat Habtemariyam Ekubay
 
 Pixel clustering (k-means, Gaussian mixture, agglomerative) on the BSDS500 images, with
 color-only and color+position features, evaluated against the human annotations with mIoU,
