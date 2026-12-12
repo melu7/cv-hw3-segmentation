@@ -39,6 +39,7 @@ All commands are run from the repository root.
 
 Individual steps:
 
+    python scripts/dataset_stats.py                              # image sizes and annotation statistics
     python scripts/select_k.py                                   # choose k (validation subset)
     python scripts/tune_lambda.py --method kmeans --k 3          # choose lambda, k-means
     python scripts/tune_lambda.py --method agglomerative --k 3   # choose lambda, agglomerative

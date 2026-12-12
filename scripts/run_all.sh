@@ -5,6 +5,7 @@ set -e
 
 python scripts/check_env.py | tee results/logs/environment.txt
 python -c "from src import dataset; dataset.write_split_files()"
+python scripts/dataset_stats.py
 
 # 1. Choose k (color-only k-means, validation subset) -- see notebook cell / src.experiment
 python scripts/select_k.py
